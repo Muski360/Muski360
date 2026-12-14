@@ -9,7 +9,7 @@
 <details>
   <summary><strong>📖 Quem sou eu</strong></summary>
   <br>
-  Curso o técnico em Desenvolvimento de Sistemas no SENAI Americana e estou no 3º de 4 termos. Sou entusiasta de tecnologia e gosto de entender como novas ferramentas surgem, quais problemas resolvem e como funcionam por dentro. Levo essa curiosidade para meus estudos, projetos e experimentos com código.
+Sou técnico em Desenvolvimento de Sistemas pelo SENAI de Americana e entusiasta de tecnologia. Gosto de entender como novas tecnologias surgem, quais problemas resolvem e como funcionam na prática. Transformo essa curiosidade em aprendizado por meio do desenvolvimento de projetos e da experimentação com diferentes ferramentas, linguagens e soluções tecnológicas.
 </details>
 
 <br>
